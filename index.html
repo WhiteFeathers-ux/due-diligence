@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-11-20T13:04:39.824099+00:00",
+  "checkedAt": "2026-11-21T15:55:21.281852+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -5729,9 +5729,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "became subject to a 4.75% SOFR strike rate cap entered into on September 29, 2026, which expires in October 2027",
       "calculations": []
+    },
+    {
+      "id": "foundation-meredith-pension-expense-reclassification",
+      "mode": "foundation",
+      "concept": "Pension expense and accumulated other comprehensive income",
+      "caseType": "Historical case",
+      "prompt": "Meredith’s US annual report for June 30, 2019 describes reclassifying pension amounts into periodic benefit cost. In a simplified example, an employer amortizes a previously recorded pension actuarial loss from accumulated other comprehensive income into pension expense. Ignore taxes and assume no contribution is made. What happens?",
+      "choices": [
+        {
+          "text": "Net income falls, the accumulated loss in equity shrinks, and cash stays unchanged.",
+          "why": "The loss moves into current earnings and out of accumulated other comprehensive income. That reclassification requires no cash payment."
+        },
+        {
+          "text": "Net income and cash both fall, and the accumulated loss in equity stays unchanged.",
+          "why": "This treats the expense as a cash contribution and leaves the reclassified amount in its original equity balance."
+        },
+        {
+          "text": "Net income stays unchanged, the accumulated loss in equity grows, and cash stays unchanged.",
+          "why": "That resembles recording a new actuarial loss in other comprehensive income. This example moves a previously recorded loss into earnings."
+        },
+        {
+          "text": "Net income rises, the accumulated loss in equity shrinks, and cash stays unchanged.",
+          "why": "A smaller accumulated loss does improve that equity component, but recognizing the loss as pension expense reduces net income."
+        }
+      ],
+      "explanation": "The amount reclassified into pension expense reduces net income while the corresponding adjustment increases accumulated other comprehensive income. Those equity effects offset each other, so the reclassification by itself leaves total equity and cash unchanged.",
+      "note": "Meredith’s disclosure is historical. The isolated reclassification and the assumptions about taxes and contributions are hypothetical.",
+      "stats": [],
+      "source": {
+        "title": "FY19 Q4 Form 10-K Project",
+        "url": "https://www.sec.gov/Archives/edgar/data/65011/000006501119000085/fy19q4form10kproject.pdf",
+        "kind": "Historical SEC annual filing",
+        "note": "Meredith’s filing describes moving amortized pension amounts from other comprehensive income into periodic benefit cost. The exercise isolates one actuarial loss."
+      },
+      "evidence": "were reclassified out of other comprehensive income as components of net periodic benefit costs.",
+      "calculations": []
+    },
+    {
+      "id": "lease-new-york-2026-termination-concession-recapture",
+      "mode": "lease",
+      "concept": "Early termination fees and recovery of lease concessions",
+      "caseType": "Adapted case",
+      "prompt": "A fictional New York bakery’s proposed lease requires it to repay the unamortized value of specified free rent and landlord build-out costs when it gives early termination notice. Rent remains due through the exit date. What should the bakery do before relying on the option to limit losses?",
+      "choices": [
+        {
+          "text": "Check the notice deadline and budget both the repayment due at notice and the rent due through exit.",
+          "why": "The option requires cash before the lease ends, and the bakery still has to fund occupancy charges until the exit date."
+        },
+        {
+          "text": "Budget the repayment at move-out, when the bakery can use cash from its final weeks of sales.",
+          "why": "The proposed terms make repayment due when notice is given, so relying on later sales could leave the bakery short when it needs to exercise the option."
+        },
+        {
+          "text": "Budget rent through exit and treat the free rent and build-out support as fully earned once the bakery opens.",
+          "why": "The termination clause expressly calls for repayment of the specified unamortized amounts."
+        },
+        {
+          "text": "Budget the repayment at notice and stop forecasting rent from that date.",
+          "why": "Notice and termination occur on different dates. Rent remains payable through termination."
+        }
+      ],
+      "explanation": "An early exit can require a substantial payment before it stops the rent bill. Compare the cash needed to exercise the option with the cost of staying, using the dates and repayment formula in the written lease.",
+      "note": "The bakery and its proposed terms are fictional. The source documents a specific New York office lease.",
+      "stats": [],
+      "source": {
+        "title": "EX-10.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/791963/000162828026071942/rxr-oppenheimerx32oldsli.htm",
+        "kind": "SEC-filed commercial lease exhibit",
+        "note": "Article 12 of the November 2026 RXR–Viner lease requires payment with notice, keeps charges due through termination, and includes specified unamortized costs and concessions in the fee. The fictional bakery draft simplifies that formula."
+      },
+      "evidence": "by delivering simultaneously to Landlord with the Termination Notice the Termination Payment.",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover verdict, the lowest-count mode, and investor, one of the three modes tied at the next count. The sources are a November 2026 SEC filing and earlier BDC financing guidance."
+  "researchNote": "Two of the three tied modes are represented. The questions draw on Meredith’s US fiscal 2019 pension disclosure and a November 2026 New York commercial lease exhibit."
 }
 </script>
 <script>
