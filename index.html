@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-11-21T15:55:21.281852+00:00",
+  "checkedAt": "2026-11-26T13:07:56.368791+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -5801,9 +5801,138 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "by delivering simultaneously to Landlord with the Termination Notice the Termination Payment.",
       "calculations": []
+    },
+    {
+      "id": "verdict-bakery-confirmed-property-remediation",
+      "mode": "verdict",
+      "concept": "Property remediation and acquisition funding",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ontario bakery Copper Lark is offered only with its property. Environmental testing confirms contamination, and counsel verifies that the buyer must complete funded cleanup before reopening. Firm quotes and a checked cash forecast show an unfunded shortfall before reopening. Lenders have declined extra funding, no additional equity is available, and the seller refuses to fund cleanup or revise the deal. At these terms, what is your verdict?",
+      "choices": [
+        {
+          "text": "Pass",
+          "why": "The confirmed cleanup and closure create a funding gap the buyer cannot cover under the offered terms."
+        },
+        {
+          "text": "Investigate",
+          "why": "Testing, legal review and firm quotes have already resolved the material uncertainty, and the parties have ruled out the available funding and deal changes."
+        },
+        {
+          "text": "Invest",
+          "why": "The bakery's historical margins reflect an operating business. They cannot supply cash while the property is closed for cleanup."
+        }
+      ],
+      "explanation": "Buying the property makes the required cleanup part of the cash needed to reopen the bakery. The verified shortfall and the seller's refusal to change terms make the offered deal unworkable.",
+      "note": "Copper Lark, its financial figures and all deal terms are fictional.",
+      "stats": [
+        [
+          "Revenue",
+          "CAD 910,000 annually before closure"
+        ],
+        [
+          "Margins",
+          "53% gross and 9% operating before closure"
+        ],
+        [
+          "Customer mix",
+          "72% retail and 28% wholesale"
+        ],
+        [
+          "Occupancy",
+          "Property included with the business"
+        ],
+        [
+          "Debt",
+          "CAD 480,000 in approved acquisition financing"
+        ],
+        [
+          "AR days",
+          "24 days for wholesale accounts"
+        ]
+      ],
+      "source": {
+        "title": "What you need to know about environmental site assessments",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/buy-lease-commercial-real-estate/what-you-need-know-about-environmental-site-assessments",
+        "kind": "Practitioner guidance",
+        "note": "BDC describes a commercial buyer who discovered contamination after purchase and paid for remediation. The bakery's cleanup obligation, closure and funding gap are training assumptions."
+      },
+      "evidence": "he discovered that the property was contaminated and had to be cleaned up",
+      "calculations": []
+    },
+    {
+      "id": "investor-eon-2026-weekly-cash-advance-repayments",
+      "mode": "investor",
+      "concept": "Weekly repayment timing and cash runway",
+      "caseType": "Historical case",
+      "prompt": "EON Resources' US quarterly filing for September 30, 2026 describes merchant cash advances with weekly repayments. What should an analyst check before concluding that a similar business can make payroll throughout the next quarter?",
+      "choices": [
+        {
+          "text": "Build a weekly cash forecast using the actual repayment dates, collection timing and payroll dates.",
+          "why": "The timing of all three determines whether cash will be available on each payday."
+        },
+        {
+          "text": "Spread the repayments evenly across the quarter and check the projected ending cash balance.",
+          "why": "A positive ending balance can conceal a cash shortfall earlier in the quarter."
+        },
+        {
+          "text": "Use the net debt carrying amount as the amount that will leave the bank account during the quarter.",
+          "why": "The carrying amount reflects accounting adjustments. The contract determines the payment amounts and dates."
+        },
+        {
+          "text": "Use quarterly operating cash flow as the payroll cushion without adjusting for advance repayments.",
+          "why": "The filing presents these repayments in financing activities, so operating cash flow alone leaves out the cash they consume."
+        }
+      ],
+      "explanation": "Weekly repayments can fall before customer collections or coincide with payroll. Forecast cash on the dates payments fall due, since a positive quarter-end balance can coexist with an earlier shortfall.",
+      "note": "The advances are documented. The payroll question applies the lesson to a hypothetical business.",
+      "stats": [],
+      "source": {
+        "title": "FORM 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1842556/000143774926038029/eonr20260930_10q.htm",
+        "kind": "SEC quarterly filing",
+        "note": "EON Resources' filing describes weekly repayments in Note 7 and shows advance repayments in financing cash flows. The payroll forecast is an exercise."
+      },
+      "evidence": "to the lender on a weekly basis through March 2027",
+      "calculations": []
+    },
+    {
+      "id": "investor-lendingclub-discretionary-fund-mark-overrides",
+      "mode": "investor",
+      "concept": "Valuation overrides and reported performance",
+      "caseType": "Historical case",
+      "prompt": "In its September 28, 2018 US settled action, the SEC found that LendingClub Asset Management and former executives improperly adjusted monthly fund returns. Which diligence request best tests whether a similar fund's reported performance depends on discretionary valuation changes?",
+      "choices": [
+        {
+          "text": "Reconcile model values to final reported marks and test material overrides against loan performance and documented approvals.",
+          "why": "This identifies which adjustments affected reported returns and tests the evidence and review behind them."
+        },
+        {
+          "text": "Compare the fund's final returns with a peer benchmark for the same months.",
+          "why": "Benchmarking can flag unusual performance, but it cannot show which marks management changed or whether those changes were supported."
+        },
+        {
+          "text": "Verify that the investor statements agree with the fund's final return reports.",
+          "why": "Both documents can carry the same adjusted values, so agreement establishes consistency only."
+        },
+        {
+          "text": "Review the written valuation policy and confirm that it allows management overrides.",
+          "why": "A policy can authorize overrides while individual adjustments still lack evidence or proper approval."
+        }
+      ],
+      "explanation": "Reconcile the model output to final marks to see how discretionary adjustments affected performance. Test the largest adjustments against evidence such as payment history and defaults, and check who approved them.",
+      "note": "The respondents settled without admitting or denying the SEC's findings.",
+      "stats": [],
+      "source": {
+        "title": "SEC Charges LendingClub Asset Management and Former Executives With Misleading Investors and Breaching Fiduciary Duty",
+        "url": "https://www.sec.gov/newsroom/press-releases/2018-223",
+        "kind": "Historical enforcement case",
+        "note": "The release summarizes the SEC's settled findings on improper monthly return adjustments. The reconciliation is a diligence exercise for a hypothetical comparable fund."
+      },
+      "evidence": "improperly adjusted monthly returns for this fund and other LCA-managed funds to improve the returns they reported to fund investors",
+      "calculations": []
     }
   ],
-  "researchNote": "Two of the three tied modes are represented. The questions draw on Meredith’s US fiscal 2019 pension disclosure and a November 2026 New York commercial lease exhibit."
+  "researchNote": "Three new cases cover verdict, the mode with the fewest cases, and investor, one of the three tied modes. Sources include a 2026 SEC filing, a 2018 SEC settlement and BDC guidance informed by its commercial-property lending experience."
 }
 </script>
 <script>
