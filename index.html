@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-11-26T13:07:56.368791+00:00",
+  "checkedAt": "2026-11-29T13:01:22.552425+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -5930,9 +5930,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "improperly adjusted monthly returns for this fund and other LCA-managed funds to improve the returns they reported to fund investors",
       "calculations": []
+    },
+    {
+      "id": "foundation-qnity-2026-debt-cost-writeoff",
+      "mode": "foundation",
+      "concept": "Debt extinguishment and the cash flow reconciliation",
+      "caseType": "Historical case",
+      "prompt": "Qnity’s US Form 10-Q for September 30, 2026 reports a debt extinguishment loss tied mainly to previously capitalized issuance costs. In a simplified example, isolate the write-off of those old costs and ignore taxes. How does the write-off affect net income and operating cash flow?",
+      "choices": [
+        {
+          "text": "It lowers net income and is added back in the indirect operating cash flow reconciliation.",
+          "why": "The write-off reduces current earnings without using cash in the current period. The add-back removes its effect from operating cash flow."
+        },
+        {
+          "text": "It lowers net income and operating cash flow in the same period.",
+          "why": "This treats recognition of the remaining cost as a new cash payment."
+        },
+        {
+          "text": "It leaves net income unchanged and appears as a financing cash outflow.",
+          "why": "The write-off enters current earnings. Actual cash payments related to the refinancing are separate transactions."
+        },
+        {
+          "text": "It lowers net income and is subtracted in the indirect operating cash flow reconciliation.",
+          "why": "Subtracting it would reduce operating cash flow a second time for a cost that used no current cash."
+        }
+      ],
+      "explanation": "Writing off the old issuance costs recognizes their remaining balance in earnings without a new payment. Under the indirect method, adding back the noncash loss keeps that write-off from reducing operating cash flow.",
+      "note": "The refinancing is documented. The question isolates the old-cost write-off in a fictional accounting example that excludes taxes, principal repayments and new fees.",
+      "stats": [],
+      "source": {
+        "title": "QUARTERLY REPORT ON FORM 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000043/q-20260930.htm",
+        "kind": "SEC quarterly filing",
+        "note": "Qnity’s debt note identifies unamortized issuance costs as the main component of its extinguishment loss. The exercise isolates that component to test its effect on the statements."
+      },
+      "evidence": "primarily related to unamortized debt issuance costs related to the portion of the Senior Secured Term Loan Facility",
+      "calculations": []
+    },
+    {
+      "id": "lease-oak-ridge-grocery-exclusive-bakery-use",
+      "mode": "lease",
+      "concept": "Existing tenant exclusivity and permitted sales",
+      "caseType": "Adapted case",
+      "prompt": "A fictional North Carolina bakery expects most sales to come from packaged bread taken home. Its draft lease allows bakery retail, but the shopping-center declaration grants a grocer exclusive rights covering some take-home bakery sales and lists exceptions. What should the owner do before counting on that revenue?",
+      "choices": [
+        {
+          "text": "Check the declaration and its exceptions against the planned sales, and secure any required written consent before signing.",
+          "why": "The declaration can restrict sales that the draft lease appears to allow. The bakery needs to verify that its specific sales model fits an exception or obtain the required consent."
+        },
+        {
+          "text": "Rely on the permitted-use clause because it expressly allows bakery retail.",
+          "why": "The landlord’s draft permission alone leaves the separate restriction benefiting the grocer unresolved."
+        },
+        {
+          "text": "Rely on the incidental-sales exception because the bread is baked on site.",
+          "why": "Where the bread is baked does not establish that selling it is incidental to another principal business."
+        },
+        {
+          "text": "Budget for the restaurant exception because the shop will offer a few seats.",
+          "why": "Seating alone does not show that the shop is primarily a restaurant selling freshly prepared food for immediate consumption."
+        }
+      ],
+      "explanation": "The 2002 Oak Ridge Commons declaration restricts specified take-home food sales on other parcels and sets out exceptions with their own conditions. The bakery’s forecast should count only the sales its operating model is confirmed to permit under the applicable documents.",
+      "note": "The bakery, draft lease terms and sales forecast are fictional. The April 9, 2002 declaration concerns Oak Ridge Commons in Guilford County, North Carolina.",
+      "stats": [],
+      "source": {
+        "title": "OUTPARCEL GROUND LEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/1398006/000119312508068685/dex10iv.htm",
+        "kind": "SEC-filed commercial lease exhibit",
+        "note": "Exhibit C contains the shopping-center declaration, including the grocer’s exclusive use and exceptions. The exercise applies those provisions to an invented bakery’s proposed sales mix."
+      },
+      "evidence": "for the sale for off-premises consumption of groceries, produce, dairy products, meats, or bakery products",
+      "calculations": []
     }
   ],
-  "researchNote": "Three new cases cover verdict, the mode with the fewest cases, and investor, one of the three tied modes. Sources include a 2026 SEC filing, a 2018 SEC settlement and BDC guidance informed by its commercial-property lending experience."
+  "researchNote": "Added two questions in foundation and lease, which were tied with verdict for the fewest research cases. The sources are Qnity’s September 2026 quarterly filing and a 2002 North Carolina shopping-center declaration attached to an SEC-filed lease."
 }
 </script>
 <script>
