@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-11-29T13:01:22.552425+00:00",
+  "checkedAt": "2026-12-02T13:05:16.585952+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6002,9 +6002,138 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "for the sale for off-premises consumption of groceries, produce, dairy products, meats, or bakery products",
       "calculations": []
+    },
+    {
+      "id": "verdict-bakery-leased-equipment-double-count",
+      "mode": "verdict",
+      "concept": "Equipment ownership and asset-based valuation",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ontario bakery Alder Glaze asks a price based on an appraisal that values its production line as owned equipment. The buyer finds equipment rental payments in the ledger, but cannot yet match the rental schedules to the appraised machines. The seller permits a serial-number review, direct lessor confirmation, and repricing. Other diligence is satisfactory. What is your verdict before committing?",
+      "choices": [
+        {
+          "text": "Investigate",
+          "why": "Match machine serial numbers to ownership records and rental schedules, confirm any terms that would carry over, and revise the valuation and cash forecast if necessary."
+        },
+        {
+          "text": "Invest",
+          "why": "An appraisal can estimate equipment value, but its ownership assumption still needs verification before that value can support the purchase price."
+        },
+        {
+          "text": "Pass",
+          "why": "The rental payments flag a resolvable issue. The buyer can establish which machines are rented and the seller is open to repricing."
+        }
+      ],
+      "explanation": "Equipment can be essential to production even when the seller has only a contractual right to use it. Establish what the buyer will acquire and what payments would continue before relying on the appraisal or projected cash flow.",
+      "note": "Alder Glaze, its transaction terms, and all figures are fictional. The financial rows describe the bakery before the proposed sale.",
+      "stats": [
+        [
+          "Revenue",
+          "CAD 1.3 million annually"
+        ],
+        [
+          "Margins",
+          "55% gross, 9% EBITDA"
+        ],
+        [
+          "Customer mix",
+          "70% retail, 30% wholesale"
+        ],
+        [
+          "Occupancy",
+          "CAD 84,000 annually"
+        ],
+        [
+          "Debt",
+          "CAD 110,000 outstanding, excluding equipment rentals"
+        ],
+        [
+          "AR days",
+          "32 on wholesale accounts"
+        ]
+      ],
+      "source": {
+        "title": "The steps you need to take BEFORE buying a business",
+        "url": "https://www.bdc.ca/en/articles-tools/start-buy-business/buy-business/due-diligence-valuation",
+        "kind": "Practitioner guidance",
+        "note": "BDC advises buyers to obtain a detailed list of the assets being sold and assess their value. The exercise invents the appraisal's ownership assumption and the unresolved equipment rental records."
+      },
+      "evidence": "The vendor should supply you with a detailed list of what is up for sale.",
+      "calculations": []
+    },
+    {
+      "id": "lease-tempus-2026-allowance-rent-conversion",
+      "mode": "lease",
+      "concept": "Converting unused improvement allowances into rent credits",
+      "caseType": "Historical case",
+      "prompt": "Tempus AI's October 13, 2026 Chicago lease amendment allows certain unused improvement funds to go toward fixed rent after the work is complete. What should a bakery operator check before treating a similar concession as opening liquidity?",
+      "choices": [
+        {
+          "text": "Verify eligible costs, when conversion is available, and which rent payments the written credit can offset.",
+          "why": "The concession affects particular rent payments after the conditions are met, so the budget must still account for contractor payments when due."
+        },
+        {
+          "text": "Budget the projected unused balance as a cash payment at possession.",
+          "why": "A rent credit reduces an amount owed. The disclosed clause directs the remaining balance toward fixed rent after completion."
+        },
+        {
+          "text": "Apply the projected credit first to taxes and operating charges.",
+          "why": "Those charges may be billed by the same landlord, but the conversion clause names fixed rent."
+        },
+        {
+          "text": "Apply the full allowance to fixed rent and budget a separate reimbursement for the work.",
+          "why": "Only the unused portion can be converted under this clause. Counting the same funds twice overstates the concession."
+        }
+      ],
+      "explanation": "The amendment gives the remaining allowance value as a fixed-rent credit after the improvements are complete. A bakery reviewing similar language should forecast construction payments and rent credits on their respective dates.",
+      "note": "The Chicago amendment is real. The bakery considering similar terms is a hypothetical application.",
+      "stats": [],
+      "source": {
+        "title": "NINTH AMENDMENT TO AGREEMENT OF LEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526442624/tem-ex10_2.htm",
+        "kind": "Executed lease amendment filed with the SEC",
+        "note": "Section 6(c) establishes the specific right to convert the unused improvement allowance toward fixed rent after completion. The bakery's budgeting decision is illustrative."
+      },
+      "evidence": "remains after completion of the Tenant Improvements towards Fixed Rent owed for the Premises.",
+      "calculations": []
+    },
+    {
+      "id": "lease-indianapolis-2016-rentable-versus-usable-area",
+      "mode": "lease",
+      "concept": "Rentable area and usable production space",
+      "caseType": "Historical case",
+      "prompt": "An April 25, 2016 Indianapolis office lease amendment counts a share of common areas in rentable area and provides a pre-commencement measurement procedure. What should a bakery do before comparing two sites quoted at the same rent per rentable square foot?",
+      "choices": [
+        {
+          "text": "Check the billed area and measurement rights, then compare total rent against the usable layout at each site.",
+          "why": "Shared area can enter the rent calculation without adding space for ovens, storage or prep."
+        },
+        {
+          "text": "Use the rentable area on each quote to estimate how much production equipment will fit.",
+          "why": "Rentable area can include shared space outside the premises. Equipment planning requires the usable dimensions and layout."
+        },
+        {
+          "text": "Compare the quoted rate and favor the site with the larger rentable area.",
+          "why": "A larger rentable figure could reflect a larger common-area allocation and a higher rent bill without a better production layout."
+        },
+        {
+          "text": "Budget rent using only the floor area inside the bakery.",
+          "why": "The lease's definition determines the billed area. Interior measurements alone do not establish the amount payable."
+        }
+      ],
+      "explanation": "The amendment includes shared space in its rent measurement and provides a process to test that measurement. The billed area helps determine occupancy cost, while the usable layout determines whether the bakery can operate as planned.",
+      "note": "The Indianapolis office amendment is real. The comparison between two bakery sites is hypothetical.",
+      "stats": [],
+      "source": {
+        "title": "FIRST LEASE AMENDMENT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517650/000151765016000131/inin-2016429xexhibit104.htm",
+        "kind": "Executed lease amendment filed with the SEC",
+        "note": "Section 3(c) defines rentable area, sets a procedure for remeasurement, and ties rent adjustments to the resulting area. The bakery site comparison is illustrative."
+      },
+      "evidence": "The Rentable Area shall include the area within the Leased Premises plus a pro rata portion",
+      "calculations": []
     }
   ],
-  "researchNote": "Added two questions in foundation and lease, which were tied with verdict for the fewest research cases. The sources are Qnity’s September 2026 quarterly filing and a 2002 North Carolina shopping-center declaration attached to an SEC-filed lease."
+  "researchNote": "Three new questions cover verdict, the least represented mode, and lease, which is tied with foundation. The pack uses a 2026 Chicago lease amendment, a 2016 Indianapolis lease amendment, and BDC acquisition guidance for a fictional Ontario bakery."
 }
 </script>
 <script>
