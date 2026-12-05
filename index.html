@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-02T13:05:16.585952+00:00",
+  "checkedAt": "2026-12-05T13:04:12.116093+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6131,9 +6131,138 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "The Rentable Area shall include the area within the Leased Premises plus a pro rata portion",
       "calculations": []
+    },
+    {
+      "id": "foundation-tesla-2026-unrealized-investment-gain",
+      "mode": "foundation",
+      "concept": "Unrealized gains in the operating cash flow reconciliation",
+      "caseType": "Historical case",
+      "prompt": "In its U.S. Form 10-Q for September 30, 2026, Tesla subtracts an unrealized gain on its SpaceX investment when reconciling net income to operating cash flow. Why is the gain subtracted?",
+      "choices": [
+        {
+          "text": "The gain increased net income without bringing in cash.",
+          "why": "The indirect reconciliation removes the gain from its starting figure because the change in investment value generated no cash receipt."
+        },
+        {
+          "text": "The subtraction records the cash paid to buy the shares.",
+          "why": "Tesla reports the purchase separately as an investing cash outflow. This line reverses the earnings effect of the unrealized gain."
+        },
+        {
+          "text": "The gain must be moved into investing cash inflows.",
+          "why": "An increase in carrying value produces no cash inflow. Actual proceeds from selling the shares would be a separate event."
+        },
+        {
+          "text": "The gain stands in for an increase in accounts receivable.",
+          "why": "The adjustment comes from remeasuring an equity investment. It involves no customer invoice or collection."
+        }
+      ],
+      "explanation": "The fair-value gain raised reported earnings while leaving cash unchanged. The indirect cash flow statement reverses that gain in the reconciliation and reports the actual share purchase separately in investing activities.",
+      "note": "The question isolates the gain reported for the nine months ended September 30, 2026.",
+      "stats": [],
+      "source": {
+        "title": "Tesla, Inc. Form 10-Q for the quarterly period ended September 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+        "kind": "SEC quarterly filing",
+        "note": "The consolidated cash flow statement identifies the unrealized gain and the separate cash purchase. The question isolates one reported adjustment."
+      },
+      "evidence": "SpaceX equity investment unrealized gain",
+      "calculations": []
+    },
+    {
+      "id": "investor-sportsmans-warehouse-bargain-purchase-gain",
+      "mode": "investor",
+      "concept": "Bargain purchase gains and maintainable earnings",
+      "caseType": "Historical case",
+      "prompt": "Sportsman’s Warehouse’s U.S. Form 10-Q for October 30, 2021 reports bargain purchase gains on store deals closed in 2020. How should an analyst estimate maintainable earnings from the acquired stores?",
+      "choices": [
+        {
+          "text": "Strip out the acquisition-date gain and model the stores’ ongoing sales and costs.",
+          "why": "The gain comes from the purchase-price allocation. Store sales, margins and occupancy costs determine ongoing operating performance."
+        },
+        {
+          "text": "Spread the gain across the acquired stores’ remaining lease terms.",
+          "why": "The lease terms govern future occupancy costs. Allocating the gain over those terms would turn a one-time accounting event into forecast profit."
+        },
+        {
+          "text": "Keep the gain in the earnings base if the asset appraisals are reliable.",
+          "why": "Reliable fair values support the acquisition accounting. They provide no evidence that the stores will earn the gain again."
+        },
+        {
+          "text": "Exclude all earnings from the acquired stores along with the gain.",
+          "why": "The stores can earn recurring operating profit after closing. Removing that profit would distort the earnings base for the continuing business."
+        }
+      ],
+      "explanation": "A bargain purchase gain reflects the acquisition-date difference between the fair value of identifiable net assets and the consideration paid. Forecast the acquired stores’ recurring economics separately, including their ongoing lease costs.",
+      "note": "The store acquisitions and purchase accounting are documented. The question asks how to use that disclosure in a forecast.",
+      "stats": [],
+      "source": {
+        "title": "Sportsman’s Warehouse Holdings, Inc. Form 10-Q for the quarterly period ended October 30, 2021",
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000155837021016617/spwh-20211030x10q.htm",
+        "kind": "SEC quarterly filing",
+        "note": "The acquisitions note explains why the 2020 deals produced bargain purchase gains and shows the purchase-price allocations. The exercise adds a forecasting decision."
+      },
+      "evidence": "below fair value purchase price consideration shown in the tables below",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-separate-warehouse-from-operating-value",
+      "mode": "verdict",
+      "concept": "Match the valuation to the assets included in the deal",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ontario bakery Sumac Press was offered with an unused warehouse. The signed deal excludes the warehouse and prices the bakery below an independent valuation of the operating assets and maintainable cash flow alone. All essential diligence is complete, including verification that the bakery needs no warehouse capacity. Financing and working capital are committed, and checked downside forecasts cover operations, maintenance and debt while preserving reserves and meeting the buyer’s return hurdle. What is your verdict?",
+      "choices": [
+        {
+          "text": "Invest",
+          "why": "The agreed price is supported by a valuation of exactly what transfers. Diligence, committed funding and the downside forecast support proceeding."
+        },
+        {
+          "text": "Investigate",
+          "why": "The asset list, standalone valuation and capacity review already resolve the warehouse question."
+        },
+        {
+          "text": "Pass",
+          "why": "The bakery can operate without the warehouse, and the deal meets the buyer’s return and cash requirements on the assets included."
+        }
+      ],
+      "explanation": "Match the valuation to the assets and cash flows the buyer will actually receive. Here, the operating business supports the price and debt payments on its own, even under the checked downside forecast.",
+      "note": "Sumac Press, all figures, and all transaction and diligence findings are fictional training assumptions. Monetary figures are in Canadian dollars.",
+      "stats": [
+        [
+          "Revenue",
+          "CAD 1.25 million annually"
+        ],
+        [
+          "Margins",
+          "46% gross margin, 12% EBITDA margin"
+        ],
+        [
+          "Customer mix",
+          "70% storefront, 30% wholesale"
+        ],
+        [
+          "Occupancy",
+          "CAD 78,000 annually for the bakery premises"
+        ],
+        [
+          "Debt",
+          "CAD 240,000 in committed acquisition debt"
+        ],
+        [
+          "AR days",
+          "24 days on credit sales"
+        ]
+      ],
+      "source": {
+        "title": "How to value a business you’d like to acquire",
+        "url": "https://www.bdc.ca/en/articles-tools/start-buy-business/buy-business/how-value-business-youd-like-acquire",
+        "kind": "Practitioner guidance",
+        "note": "BDC discusses valuing business assets separately and assessing debt service after a transaction. The bakery, deal terms and financial figures are fictional."
+      },
+      "evidence": "you may find the target company’s real estate holdings more attractive as an asset than the entire business.",
+      "calculations": []
     }
   ],
-  "researchNote": "Three new questions cover verdict, the least represented mode, and lease, which is tied with foundation. The pack uses a 2026 Chicago lease amendment, a 2016 Indianapolis lease amendment, and BDC acquisition guidance for a fictional Ontario bakery."
+  "researchNote": "Three new questions include foundation and verdict, the two modes tied for the fewest cases. The pack draws on Tesla’s September 2026 filing, a Sportsman’s Warehouse disclosure about 2020 store acquisitions, and BDC acquisition valuation guidance."
 }
 </script>
 <script>
