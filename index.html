@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-05T13:04:12.116093+00:00",
+  "checkedAt": "2026-12-08T15:01:34.466779+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6260,9 +6260,138 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "you may find the target company’s real estate holdings more attractive as an asset than the entire business.",
       "calculations": []
+    },
+    {
+      "id": "foundation-amazon-2026-unpaid-equipment-additions",
+      "mode": "foundation",
+      "concept": "Equipment acquired on credit and cash-flow timing",
+      "caseType": "Historical case",
+      "prompt": "Amazon’s U.S. Form 10-Q for September 30, 2026 describes technology infrastructure received under extended supplier terms. In a simplified example, equipment is received and capitalized before the supplier is paid. What happens at receipt, before depreciation?",
+      "choices": [
+        {
+          "text": "Equipment and accounts payable rise, with no cash flow at receipt.",
+          "why": "The business has received a capital asset and owes the supplier. Cash will move when payment is made."
+        },
+        {
+          "text": "Equipment rises and investing cash outflow is recorded at receipt, while the payable waits until the invoice is due.",
+          "why": "The obligation arises when the equipment is received under the purchase terms. Investing cash flow reflects the eventual payment."
+        },
+        {
+          "text": "Equipment and accounts payable rise, and the increase in payables produces an operating cash inflow.",
+          "why": "The payable arose from a noncash equipment acquisition. Including it as an operating cash inflow would create cash flow where none occurred."
+        },
+        {
+          "text": "Operating expense and accounts payable rise, and equipment is recorded when the supplier is paid.",
+          "why": "The facts call for capitalization at receipt. The payment date determines when cash moves."
+        }
+      ],
+      "explanation": "The balance sheet records the equipment and supplier obligation when the equipment is received. Amazon’s filing reports the subsequent payments under these arrangements as purchases of property and equipment in its cash-flow statement.",
+      "note": "The filing is historical evidence. The single-equipment transaction isolates the accounting before depreciation and uses no company amounts.",
+      "stats": [],
+      "source": {
+        "title": "amzn-20260930",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "kind": "Company quarterly filing",
+        "note": "Amazon describes how it classifies unpaid infrastructure purchases and later payments. The exercise isolates a simplified receipt before payment."
+      },
+      "evidence": "amounts outstanding under such purchase orders for assets received are classified as “Accounts payable” on our consolidated balance sheets",
+      "calculations": []
+    },
+    {
+      "id": "foundation-time-warner-aol-europe-consolidation",
+      "mode": "foundation",
+      "concept": "Consolidation and reported debt",
+      "caseType": "Historical case",
+      "prompt": "In its March 2005 U.S. action in the District of Columbia, the SEC alleged that Time Warner failed to consolidate AOL Europe after an agreement gave AOL control. In a simplified example where consolidation is required, how should the group present the controlled entity’s external debt?",
+      "choices": [
+        {
+          "text": "Include the full external debt on the consolidated balance sheet.",
+          "why": "Consolidation includes the controlled entity’s liabilities to outside creditors in full."
+        },
+        {
+          "text": "Include external debt in proportion to the parent’s ownership percentage.",
+          "why": "An ownership percentage may affect how equity and earnings are attributed. It does not scale the debt included under full consolidation."
+        },
+        {
+          "text": "Include only the external debt directly guaranteed by the parent.",
+          "why": "The consolidated balance sheet covers the controlled entity’s external obligations regardless of whether the parent separately guarantees them."
+        },
+        {
+          "text": "Eliminate the external debt as part of the consolidation process.",
+          "why": "Consolidation eliminates balances within the group. A liability owed to an outside lender remains."
+        }
+      ],
+      "explanation": "Consolidated statements present the parent and its controlled entities as one reporting group, so the group includes their obligations to outside lenders. The SEC alleged that omitting AOL Europe understated Time Warner’s total debt, and Time Warner agreed to correct its consolidation in a settlement without admitting or denying the allegations.",
+      "note": "The question assumes consolidation is required and asks how that affects external debt. It uses no company amounts.",
+      "stats": [],
+      "source": {
+        "title": "SEC CHARGES TIME WARNER WITH FRAUD, AIDING AND ABETTING FRAUDS BY OTHERS, AND VIOLATING A PRIOR CEASE-AND-DESIST ORDER; CFO, CONTROLLER, AND DEPUTY CONTROLLER CHARGED WITH CAUSING REPORTING VIOLATIONS",
+        "url": "https://www.sec.gov/newsroom/press-releases/2005-38-sec-charges-time-warner-fraud-aiding-abetting-frauds-others-violating-prior-cease-desist-order-cfo",
+        "kind": "Historical enforcement case",
+        "note": "The release describes the SEC’s consolidation allegations and Time Warner’s agreement to restate. The exercise assumes a controlled entity with external debt."
+      },
+      "evidence": "GAAP requires consolidation when one entity has a controlling financial interest in another entity.",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-earnout-from-collected-profit",
+      "mode": "verdict",
+      "concept": "Earn-out terms and acquisition downside",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ontario bakery Pearl Spatula has an unproven frozen-dough line. The seller accepts an upfront price below an independent valuation of the established bakery and a capped earn-out payable solely from the new line’s collected cash profit after launch costs. Counsel verifies the formula and payment terms. All essential diligence is complete, launch spending is capped and funded, and committed financing and working capital cover operations, maintenance and debt even if the line earns nothing, while preserving reserves and meeting the buyer’s return hurdle. What is your verdict?",
+      "choices": [
+        {
+          "text": "Invest",
+          "why": "The established bakery supports the upfront price and downside return. Additional consideration depends on cash profit from the new line under verified terms."
+        },
+        {
+          "text": "Investigate",
+          "why": "A sales trial could refine the upside estimate, but the verified acquisition case already meets the return hurdle with zero profit from the new line."
+        },
+        {
+          "text": "Pass",
+          "why": "The funded launch cap and contingent payment limit exposure. The checked downside already covers operating needs and debt while preserving reserves."
+        }
+      ],
+      "explanation": "The established business supports the upfront price even when the new line contributes no profit. The seller receives extra consideration only if the line generates collected cash profit after launch costs, and the cap limits the total earn-out.",
+      "note": "Pearl Spatula, all figures, the frozen-dough line, the negotiated terms and the diligence results are fictional training assumptions.",
+      "stats": [
+        [
+          "Revenue",
+          "CAD 1.2 million annually from established operations"
+        ],
+        [
+          "Margins",
+          "11% normalized operating margin on established operations"
+        ],
+        [
+          "Customer mix",
+          "75% retail, 25% wholesale"
+        ],
+        [
+          "Occupancy",
+          "CAD 84,000 annual rent and occupancy charges"
+        ],
+        [
+          "Debt",
+          "CAD 230,000 committed acquisition term loan"
+        ],
+        [
+          "AR days",
+          "24 days on wholesale credit sales"
+        ]
+      ],
+      "source": {
+        "title": "How to finance the sale of your business",
+        "url": "https://www.bdc.ca/en/articles-tools/change-ownership/sell-business/how-finance-sale-your-business",
+        "kind": "Practitioner guidance",
+        "note": "BDC explains how an earn-out can tie part of the price to the performance of a new initiative. The bakery, payment formula and verified downside are fictional."
+      },
+      "evidence": "earned only if and when certain conditions are met",
+      "calculations": []
     }
   ],
-  "researchNote": "Three new questions include foundation and verdict, the two modes tied for the fewest cases. The pack draws on Tesla’s September 2026 filing, a Sportsman’s Warehouse disclosure about 2020 store acquisitions, and BDC acquisition valuation guidance."
+  "researchNote": "Foundation and verdict were tied for the fewest cases. This pack adds two foundation questions grounded in a 2026 filing and a 2005 enforcement release, plus one fictional verdict question grounded in BDC guidance on earn-outs."
 }
 </script>
 <script>
