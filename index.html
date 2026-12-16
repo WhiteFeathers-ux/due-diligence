@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-08T15:01:34.466779+00:00",
+  "checkedAt": "2026-12-16T13:01:34.073807+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6389,9 +6389,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "earned only if and when certain conditions are met",
       "calculations": []
+    },
+    {
+      "id": "investor-chipotle-2026-expansion-versus-existing-store-growth",
+      "mode": "investor",
+      "concept": "Expansion-driven revenue versus existing-store demand",
+      "caseType": "Historical case",
+      "prompt": "Chipotle’s October 28, 2026 US earnings release reported total revenue growth of 9.6%, comparable restaurant sales growth of 2.1% and transaction growth of 0.8%. New openings drove most revenue growth. Before forecasting sales for an existing restaurant with no expansion planned, which approach is strongest?",
+      "choices": [
+        {
+          "text": "Separate new-store contributions from comparable sales, then examine transaction growth and average spending per visit.",
+          "why": "This isolates the demand and spending trends relevant to an established location without assuming additional openings."
+        },
+        {
+          "text": "Apply total company revenue growth because it captures the performance of the entire restaurant network.",
+          "why": "Network growth includes sales from additional locations that the existing restaurant will not open."
+        },
+        {
+          "text": "Use comparable sales growth as the expected increase in customer visits.",
+          "why": "Comparable sales also reflect changes in average spending, so they do not measure visits alone."
+        },
+        {
+          "text": "Use average-check growth as the sales forecast because transaction changes are already reflected in the average check.",
+          "why": "Average spending per transaction excludes changes in transaction volume. Both drivers matter for revenue."
+        }
+      ],
+      "explanation": "Chipotle identified restaurant openings as the main driver of its revenue increase and separately disclosed changes in comparable transactions and average check. An analyst forecasting an established restaurant should examine those underlying drivers and test whether they apply locally.",
+      "note": "Historical US company disclosure for the quarter ended September 30, 2026. The existing-restaurant forecasting scenario is a training application. All stated growth rates are reported figures.",
+      "stats": [],
+      "source": {
+        "title": "CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTS",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000103/cmg-20261028xex991.htm",
+        "kind": "First-party operating results",
+        "note": "Chipotle reports total and comparable sales growth, transaction growth, average-check growth and the contribution of restaurant openings. The forecasting decision is illustrative."
+      },
+      "evidence": "The increase was driven by new restaurant openings and, to a lesser extent, comparable restaurant sales.",
+      "calculations": []
+    },
+    {
+      "id": "lease-bakery-shared-grease-system-duplicate-costs",
+      "mode": "lease",
+      "concept": "Shared infrastructure charges and tenant-specific equipment obligations",
+      "caseType": "Adapted case",
+      "prompt": "A fictional Los Angeles bakery’s proposed lease charges it a share of the building’s grease-management expenses. A separate rider requires the bakery to install and maintain any special interceptor required for its operations at its own expense. The opening budget assumes the shared system covers every grease-related cost. What should the owner do?",
+      "choices": [
+        {
+          "text": "Verify whether a separate interceptor is required and budget its installation and upkeep alongside applicable shared-system charges.",
+          "why": "The rider creates a potential additional obligation even when the bakery contributes to a shared system."
+        },
+        {
+          "text": "Budget only the shared charge because participation transfers responsibility for specialized equipment to the landlord.",
+          "why": "The separate rider expressly assigns qualifying specialized equipment costs to the tenant."
+        },
+        {
+          "text": "Budget only the private interceptor because installing it automatically cancels shared-system charges.",
+          "why": "The proposed terms establish no automatic exemption from the shared charges."
+        },
+        {
+          "text": "Budget the private installation but assume subsequent servicing is included in the shared maintenance charge.",
+          "why": "The rider also assigns maintenance of the special interceptor to the tenant."
+        }
+      ],
+      "explanation": "A May 21, 2021 Los Angeles retail lease illustrates how shared grease-management expenses can coexist with tenant-funded specialized equipment. The bakery should verify technical requirements, obtain installation and servicing quotes, and negotiate any desired exemption in writing before committing.",
+      "note": "The bakery and its budget are fictional. The overlapping cost provisions are adapted from a California retail lease between SRT LA Retail, LLC and Intent to Dine, LLC. These are contract-specific terms, not a general statement of California law.",
+      "stats": [],
+      "source": {
+        "title": "RETAIL LEASE (3705-3709 W. Sunset Blvd., Los Angeles, CA 90026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1446371/000144637122000011/leaseagreementwithintent.htm",
+        "kind": "SEC-filed commercial lease",
+        "note": "Exhibit E, Restaurant Rider, section 2.3 provides for shared-system expenses and separately assigns required special interceptor installation and maintenance to the tenant. The bakery scenario is fictional."
+      },
+      "evidence": "shall be installed and maintained by Tenant at Tenant's sole cost and expense",
+      "calculations": []
     }
   ],
-  "researchNote": "Foundation and verdict were tied for the fewest cases. This pack adds two foundation questions grounded in a 2026 filing and a 2005 enforcement release, plus one fictional verdict question grounded in BDC guidance on earn-outs."
+  "researchNote": "Two new cases cover investor and lease, both tied for the fewest existing research cases. Primary sources include Chipotle’s October 2026 operating results and a May 2021 California retail lease. Both were opened and reviewed. Neither question requires a scored calculation."
 }
 </script>
 <script>
