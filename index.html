@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-16T13:01:34.073807+00:00",
+  "checkedAt": "2026-12-18T13:01:35.756595+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6461,9 +6461,138 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "shall be installed and maintained by Tenant at Tenant's sole cost and expense",
       "calculations": []
+    },
+    {
+      "id": "verdict-bakery-gross-sales-royalty-losses",
+      "mode": "verdict",
+      "concept": "Franchise royalties and break-even economics",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ohio bakery Golden Paddle operates under a franchise agreement. The seller’s forecast assumes royalties stop during loss-making months. Counsel confirms royalties remain payable on gross sales, and independently checked forecasts including those payments show continuing cash losses. The franchisor refuses concessions, no feasible operating changes restore profitability, and the seller refuses revised terms. At these offered terms, what is your verdict?",
+      "choices": [
+        {
+          "text": "Pass",
+          "why": "The verified royalty obligation makes the offered business economically unacceptable, with no workable remedy available."
+        },
+        {
+          "text": "Investigate",
+          "why": "The contract terms and financial consequences have already been independently established. The relevant parties have rejected concessions."
+        },
+        {
+          "text": "Invest",
+          "why": "The seller’s forecast depends on royalty relief that the agreement does not provide."
+        }
+      ],
+      "explanation": "A gross-sales royalty can remain payable during an unprofitable month. Including that obligation in the operating forecast reveals a continuing cash deficit that the proposed deal cannot resolve.",
+      "note": "Golden Paddle, its name, financial figures, agreement, forecasts and negotiations are fictional training assumptions. The FTC describes possible franchise royalty structures. The specific obligation comes from the fictional agreement.",
+      "stats": [
+        [
+          "Revenue",
+          "$920,000 annually"
+        ],
+        [
+          "Margins",
+          "Operating margin −4% after royalties"
+        ],
+        [
+          "Customer mix",
+          "82% retail, 18% wholesale"
+        ],
+        [
+          "Occupancy",
+          "9% of revenue"
+        ],
+        [
+          "Debt",
+          "$110,000 proposed acquisition loan"
+        ],
+        [
+          "AR days",
+          "14 days"
+        ]
+      ],
+      "source": {
+        "title": "A Consumer’s Guide to Buying a Franchise",
+        "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+        "kind": "Federal consumer guidance",
+        "note": "The FTC explains that franchise royalties may depend on gross income and remain payable during losses. The bakery and acquisition decision are fictional."
+      },
+      "evidence": "Typically, you must pay royalties for the right to use the franchisor’s name, even if you are losing money.",
+      "calculations": []
+    },
+    {
+      "id": "foundation-target-2026-prior-year-settlement-comparison",
+      "mode": "foundation",
+      "concept": "Prior-period gains and earnings comparisons",
+      "caseType": "Historical case",
+      "prompt": "Target’s May 20, 2026 US earnings release reported lower first-quarter GAAP earnings per share but higher adjusted earnings per share versus the prior year. The prior-year quarter included litigation settlement gains. How can both comparisons be correct?",
+      "choices": [
+        {
+          "text": "Removing the prior-year gain lowers the adjusted comparison base, which can reverse the direction of earnings growth.",
+          "why": "The same current-quarter earnings can fall below prior-year reported earnings while exceeding prior-year earnings without the gain."
+        },
+        {
+          "text": "The settlement gain must have reduced prior-year GAAP earnings because it was recorded within operating expenses.",
+          "why": "A gain can reduce reported expenses and increase earnings. Its placement within an expense category does not reverse its economic effect."
+        },
+        {
+          "text": "The company must have recognized the prior-year settlement again in current-quarter adjusted earnings.",
+          "why": "Target’s reconciliation removes the gain from the prior-year comparison. It does not transfer the gain into the current quarter."
+        },
+        {
+          "text": "Adjusted earnings per share must measure cash collected during the quarter instead of accounting earnings.",
+          "why": "Adjusted earnings remain an earnings measure. Removing a specified gain does not convert earnings into cash flow."
+        }
+      ],
+      "explanation": "A favorable settlement raised Target’s prior-year reported earnings, creating a more demanding comparison for the following year. Reviewing both periods’ reconciliations explains how reported earnings can decline while adjusted earnings rise.",
+      "note": "Historical US company disclosure dated May 20, 2026. The exercise uses Target’s reported comparison and adjustment without inventing company figures.",
+      "stats": [],
+      "source": {
+        "title": "Target Corporation Reports First Quarter Earnings",
+        "url": "https://corporate.target.com/press/release/2026/05/target-corporation-reports-first-quarter-earnings",
+        "kind": "Official company earnings release",
+        "note": "Target reports opposite year-over-year directions for GAAP and adjusted EPS and identifies prior-year credit card litigation settlement gains as the adjustment."
+      },
+      "evidence": "The adjustment removes the favorable impact of the settlement gains from prior-year EPS, SG&A Expenses and Operating Income.",
+      "calculations": []
+    },
+    {
+      "id": "investor-dell-supplier-exclusivity-earnings-dependence",
+      "mode": "investor",
+      "concept": "Supplier incentives and sustainable earnings",
+      "caseType": "Historical case",
+      "prompt": "In its July 2010 US action, the SEC alleged that Dell relied on Intel exclusivity payments to meet earnings expectations and that payments fell after Dell announced plans to use competing processors. Before valuing a similar company that plans to diversify suppliers, what should an analyst examine?",
+      "choices": [
+        {
+          "text": "Review incentive agreements and model earnings under the proposed supplier mix, including payments that could disappear.",
+          "why": "This identifies how much historical profit depends on sourcing restrictions and whether diversification changes the economics."
+        },
+        {
+          "text": "Carry forward average historical incentive income because the supplier paid it consistently.",
+          "why": "Past payment consistency provides little assurance when the proposed sourcing change may eliminate eligibility."
+        },
+        {
+          "text": "Model the alternative suppliers’ purchase prices while keeping existing incentive payments unchanged.",
+          "why": "Lower purchase prices may be offset by lost payments under the existing supplier agreement."
+        },
+        {
+          "text": "Exclude every supplier incentive permanently, even when contracts support continued payments under the new sourcing plan.",
+          "why": "A blanket exclusion can understate sustainable earnings. The forecast should reflect the actual conditions and expected purchasing activity."
+        }
+      ],
+      "explanation": "Supplier diversification can change both purchase costs and eligibility for incentive payments. An analyst should evaluate those effects together before treating historical operating margins as sustainable.",
+      "note": "The SEC filed its complaint in US federal court in Washington, D.C., in July 2010. Dell consented to settlement without admitting or denying the allegations. The hypothetical analyst’s sourcing review is a training application.",
+      "stats": [],
+      "source": {
+        "title": "SEC Charges Dell and Senior Executives with Disclosure and Accounting Fraud",
+        "url": "https://www.sec.gov/newsroom/press-releases/2010-131-sec-charges-dell-senior-executives-disclosure-accounting-fraud",
+        "kind": "Historical enforcement case",
+        "note": "The SEC describes alleged reliance on Intel exclusivity payments, their subsequent reduction and the settlement terms. The exercise applies those allegations to a hypothetical valuation review."
+      },
+      "evidence": "Intel cut its payments after Dell announced its intention to begin using AMD CPUs.",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover investor and lease, both tied for the fewest existing research cases. Primary sources include Chipotle’s October 2026 operating results and a May 2021 California retail lease. Both were opened and reviewed. Neither question requires a scored calculation."
+  "researchNote": "Three new cases cover verdict and two modes tied for the next-lowest count. Opened primary sources include Target’s 2026 earnings release, the SEC’s 2010 Dell action and FTC franchise guidance. The fictional acquisition is explicitly labeled, and historical allegations are distinguished from admissions. No scored arithmetic is required."
 }
 </script>
 <script>
