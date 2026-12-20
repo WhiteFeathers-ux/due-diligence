@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-18T13:01:35.756595+00:00",
+  "checkedAt": "2026-12-20T13:01:54.237815+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6590,9 +6590,102 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "Intel cut its payments after Dell announced its intention to begin using AMD CPUs.",
       "calculations": []
+    },
+    {
+      "id": "lease-agility-2026-partial-month-holdover",
+      "mode": "lease",
+      "concept": "Holdover rent and partial-month exposure",
+      "caseType": "Historical case",
+      "prompt": "Agility Robotics’ October 2, 2026 Pittsburgh, Pennsylvania warehouse lease imposes premium holdover rent without a reduction for partial months. What should a bakery operator learn before budgeting a short delay in moving out under similar terms?",
+      "choices": [
+        {
+          "text": "Budget the full applicable monthly holdover charge and negotiate a written extension or prorated arrangement before expiry.",
+          "why": "Even a brief delay can trigger a full monthly charge under this wording. A negotiated extension can establish different terms."
+        },
+        {
+          "text": "Prorate the premium monthly rent according to the actual number of extra days.",
+          "why": "The lease expressly excludes reductions for partial months, making daily proration an unsupported assumption."
+        },
+        {
+          "text": "Budget ordinary rent for the first month because the premium begins only after the initial holdover period.",
+          "why": "The first holdover period already carries a premium. A higher rate applies later."
+        },
+        {
+          "text": "Assume payment of the premium secures another month of occupancy without further landlord approval.",
+          "why": "The lease preserves the landlord’s right of reentry and says accepting rent alone does not renew the lease."
+        }
+      ],
+      "explanation": "The filed lease charges premium rent from the beginning of a holdover and retains additional occupancy charges. A short moving delay can therefore create a substantial cash obligation without securing continued possession.",
+      "note": "The October 2026 Pennsylvania lease and its holdover provisions are real. The bakery application is hypothetical and does not establish a general rule of US lease law.",
+      "stats": [],
+      "source": {
+        "title": "MULTI TENANT WAREHOUSE LEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116898/ea031120401ex10-16.htm",
+        "kind": "Executed commercial lease filed with the SEC",
+        "note": "The Holding Over article establishes premium monthly charges, exclusion of partial-month reductions and preserved landlord remedies. The bakery moving delay is hypothetical."
+      },
+      "evidence": "without reduction for any partial months during any such holdover",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-franchise-online-channel-restriction",
+      "mode": "verdict",
+      "concept": "Franchise sales-channel restrictions and acquisition value",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ohio bakery Clover Mill’s asking price depends on launching direct online sales throughout its protected territory. Counsel confirms the franchise agreement reserves those sales exclusively to the franchisor, which refuses an amendment. Independent valuation of the permitted business falls below the asking price, and verified forecasts without online sales fail the buyer’s fixed return hurdle. No feasible alternative closes the gap, and the seller refuses repricing. What is your verdict?",
+      "choices": [
+        {
+          "text": "Pass",
+          "why": "The required sales channel is contractually unavailable, and the verified economics of the permitted business fail the buyer’s investment criteria at the fixed price."
+        },
+        {
+          "text": "Investigate",
+          "why": "Further review would help if the online rights were uncertain. Counsel has confirmed the restriction, the franchisor has refused changes and the remaining business has been independently valued."
+        },
+        {
+          "text": "Invest",
+          "why": "Territorial protection alone does not establish online selling rights. The proposed purchase depends on earnings the buyer cannot generate under the confirmed agreement."
+        }
+      ],
+      "explanation": "The FTC advises prospective franchisees to examine internet selling rights separately from territorial protections. Here, the confirmed restriction removes the growth opportunity supporting the asking price, leaving an unacceptable return on the offered terms.",
+      "note": "Clover Mill, its Ohio location, all financial figures, contractual restrictions, negotiations and diligence outcomes are fictional training assumptions. The FTC guidance supplies the underlying diligence principle.",
+      "stats": [
+        [
+          "Revenue",
+          "$1.24 million annually"
+        ],
+        [
+          "Margins",
+          "9% operating margin"
+        ],
+        [
+          "Customer mix",
+          "76% in-store, 24% wholesale"
+        ],
+        [
+          "Occupancy",
+          "8% of revenue"
+        ],
+        [
+          "Debt",
+          "$310,000 proposed acquisition loan"
+        ],
+        [
+          "AR days",
+          "21 days"
+        ]
+      ],
+      "source": {
+        "title": "Franchise Fundamentals: Taking a deep dive into the Franchise Disclosure Document",
+        "url": "https://www.ftc.gov/business-guidance/blog/2023/05/franchise-fundamentals-taking-deep-dive-franchise-disclosure-document",
+        "kind": "US federal regulator guidance",
+        "note": "The FTC’s May 2023 guidance explains that franchise disclosures address geographic protections and separate internet selling restrictions. The specific bakery agreement and acquisition economics are fictional."
+      },
+      "evidence": "whether the franchisor or other franchisees may use the internet to sell in your territory",
+      "calculations": []
     }
   ],
-  "researchNote": "Three new cases cover verdict and two modes tied for the next-lowest count. Opened primary sources include Target’s 2026 earnings release, the SEC’s 2010 Dell action and FTC franchise guidance. The fictional acquisition is explicitly labeled, and historical allegations are distinguished from admissions. No scored arithmetic is required."
+  "researchNote": "Two new cases cover the least-represented modes, lease and verdict. Research combines an executed October 2026 Pennsylvania warehouse lease with May 2023 FTC franchise guidance. Both primary sources were opened and reviewed. The verdict scenario and all its financial figures are fictional."
 }
 </script>
 <script>
