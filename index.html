@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-20T13:01:54.237815+00:00",
+  "checkedAt": "2026-12-23T16:25:37.034117+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6683,9 +6683,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "whether the franchisor or other franchisees may use the internet to sell in your territory",
       "calculations": []
+    },
+    {
+      "id": "foundation-surgepays-2026-interest-paid-in-kind",
+      "mode": "foundation",
+      "concept": "Accrued interest converted into loan principal",
+      "caseType": "Historical case",
+      "prompt": "SurgePays’ US Form 10-Q for September 30, 2026 reports that accrued interest was added to convertible note principal without an additional advance. Isolating the conversion of previously expensed interest into principal, what happens?",
+      "choices": [
+        {
+          "text": "Accrued interest payable falls, loan principal rises, and cash and current earnings remain unchanged.",
+          "why": "The borrower transfers an existing obligation into the loan balance. The interest expense was already recognized."
+        },
+        {
+          "text": "Loan principal rises and financing cash inflow increases by the same amount.",
+          "why": "An increase in principal can occur without the lender advancing any additional cash."
+        },
+        {
+          "text": "Accrued interest payable falls and the borrower recognizes a gain from debt forgiveness.",
+          "why": "The borrower still owes the interest through the increased principal balance."
+        },
+        {
+          "text": "Loan principal rises and the borrower records the entire interest expense again.",
+          "why": "Recording the previously accrued expense a second time would double-count the borrowing cost."
+        }
+      ],
+      "explanation": "Interest paid in kind can increase loan principal without consuming cash at that moment. Converting an existing interest payable into principal changes the composition of liabilities while leaving the borrower responsible for repayment.",
+      "note": "Historical US filing. The exercise isolates the conversion of previously accrued interest and excludes other note amendments, valuation effects and subsequent interest.",
+      "stats": [],
+      "source": {
+        "title": "SURGEPAYS, INC. — FORM 10-Q for the quarterly period ended September 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053834/form10-q.htm",
+        "kind": "Historical company filing",
+        "note": "The filing documents interest added to principal without an additional advance during the quarter. The exercise simplifies the accounting to that conversion alone."
+      },
+      "evidence": "Accrued interest of $1,587,862 was added to principal as interest paid in kind",
+      "calculations": []
+    },
+    {
+      "id": "investor-harley-davidson-payment-extensions-delinquency",
+      "mode": "investor",
+      "concept": "Payment extensions and underlying credit quality",
+      "caseType": "Historical case",
+      "prompt": "Harley-Davidson’s US 2022 annual report attributed unusually low 2021 motorcycle-loan delinquency partly to pandemic payment extensions and federal stimulus. Before projecting similarly low credit losses into a lender’s valuation, what should an analyst examine?",
+      "choices": [
+        {
+          "text": "Compare extended and unextended loans, tracking payments and defaults after relief expires.",
+          "why": "Following borrowers beyond the relief period helps distinguish temporary payment flexibility from sustained repayment ability."
+        },
+        {
+          "text": "Use the reported delinquency rate alone because every loan was measured against its contractual due date.",
+          "why": "A revised due date can improve reported payment status without establishing whether the borrower can resume regular payments."
+        },
+        {
+          "text": "Treat every loan receiving an extension as a permanent credit loss.",
+          "why": "Some borrowers resume payment successfully. An extension alone does not establish the ultimate loss."
+        },
+        {
+          "text": "Focus on collateral auction prices and assume stable recovery values establish stable borrower performance.",
+          "why": "Collateral recoveries influence the amount lost after default, while borrower payment behavior affects the likelihood of default."
+        }
+      ],
+      "explanation": "Payment extensions can temporarily reduce measured delinquency by changing when payments become due. Comparing repayment outcomes after relief ends gives an analyst stronger evidence for estimating sustainable credit losses and earnings.",
+      "note": "Historical US operating experience disclosed in Harley-Davidson’s fiscal 2022 filing. The proposed borrower-group analysis is a diligence exercise and does not imply misconduct or predict subsequent company results.",
+      "stats": [],
+      "source": {
+        "title": "Harley-Davidson, Inc. — FORM 10-K for the fiscal year ended December 31, 2022",
+        "url": "https://www.sec.gov/Archives/edgar/data/793952/000079395223000046/hog-20221231.htm",
+        "kind": "Historical company filing",
+        "note": "Management discusses the influence of stimulus and payment extensions on 2021 delinquency. The exercise proposes an independent test of whether similar results are sustainable."
+      },
+      "evidence": "the effects of COVID-19 pandemic-related retail payment extensions",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover the least-represented modes, lease and verdict. Research combines an executed October 2026 Pennsylvania warehouse lease with May 2023 FTC franchise guidance. Both primary sources were opened and reviewed. The verdict scenario and all its financial figures are fictional."
+  "researchNote": "All four modes were tied at 39 cases. Two new historical cases cover foundation and investor, using opened SEC filings from 2026 and 2022. The lessons address noncash interest capitalization and the effect of payment extensions on credit-quality indicators."
 }
 </script>
 <script>
