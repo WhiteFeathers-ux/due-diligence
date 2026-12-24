@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-23T16:25:37.034117+00:00",
+  "checkedAt": "2026-12-24T13:01:46.890769+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6755,9 +6755,102 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "the effects of COVID-19 pandemic-related retail payment extensions",
       "calculations": []
+    },
+    {
+      "id": "lease-box-2026-after-hours-hvac",
+      "mode": "lease",
+      "concept": "After-hours operating costs",
+      "caseType": "Historical case",
+      "prompt": "Box’s August 21, 2026 office lease amendment in Redwood City, California allows control over HVAC operating hours while retaining an hourly after-hours charge for Building A. What should a bakery planning predawn production learn from this arrangement?",
+      "choices": [
+        {
+          "text": "Compare production hours with included building hours and budget separately for applicable HVAC charges and utilities.",
+          "why": "The right to operate equipment outside normal hours can carry additional charges that affect the cost of each production shift."
+        },
+        {
+          "text": "Budget only additional electricity because tenant control of the HVAC schedule eliminates service charges.",
+          "why": "Box’s agreement preserves a separate hourly charge even though the tenant pays for HVAC utilities."
+        },
+        {
+          "text": "Use customer opening hours to estimate additional HVAC costs.",
+          "why": "Production staff may require ventilation and temperature control well before customers arrive."
+        },
+        {
+          "text": "Assume after-hours service is included whenever the lease permits round-the-clock access.",
+          "why": "Access rights and the pricing of building services are separate contractual provisions."
+        }
+      ],
+      "explanation": "Box secured substantial control over its HVAC schedule while retaining a separate after-hours service rate. A bakery should check the proposed lease against its actual production schedule and include applicable charges when evaluating occupancy costs and break-even sales.",
+      "note": "The California office lease terms are historical. The bakery application is a hypothetical training example and does not establish standard retail lease terms.",
+      "stats": [],
+      "source": {
+        "title": "SEVENTH AMENDMENT TO OFFICE LEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526368289/box-ex10_2.htm",
+        "kind": "SEC-filed commercial lease amendment",
+        "note": "The executed Box amendment establishes scheduling rights, separate utility responsibility and an hourly after-hours HVAC rate. The bakery application is hypothetical."
+      },
+      "evidence": "The rate for after-hours HVAC service for Building A is $10.20 per hour",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-franchise-outlet-owner-turnover",
+      "mode": "verdict",
+      "concept": "Outlet ownership turnover and location-specific earnings",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ohio bakery Millstone Finch has changed franchise owners repeatedly. The franchisor now owns the outlet and supports its asking price with systemwide earnings averages. The outlet’s prior operating statements and reasons for ownership changes remain unverified. The franchisor permits independent financial review, interviews with former owners and repricing. Other diligence is satisfactory. Before accepting the price, what is your verdict?",
+      "choices": [
+        {
+          "text": "Investigate",
+          "why": "Obtain the outlet’s historical results and interview former owners to establish whether the turnover reflects persistent operating problems. The seller permits verification and repricing."
+        },
+        {
+          "text": "Invest",
+          "why": "Systemwide averages cannot establish this location’s maintainable earnings or explain its repeated ownership changes."
+        },
+        {
+          "text": "Pass",
+          "why": "Repeated turnover is a warning sign, but the evidence has yet to establish an unacceptable deal. The available investigation could resolve the uncertainty."
+        }
+      ],
+      "explanation": "The FTC identifies repeated ownership changes as a reason to examine an individual franchise outlet’s profitability and operating history. Verify location-specific earnings and the circumstances of prior exits before deciding whether the asking price is justified.",
+      "note": "Millstone Finch, all financial statistics, ownership history and transaction terms are fictional. The diligence principle comes from US FTC guidance published in September 2020.",
+      "stats": [
+        [
+          "Revenue",
+          "$940,000 annually, seller-reported"
+        ],
+        [
+          "Margins",
+          "13% EBITDA margin, systemwide benchmark"
+        ],
+        [
+          "Customer mix",
+          "85% retail, 15% catering"
+        ],
+        [
+          "Occupancy",
+          "9% of reported revenue"
+        ],
+        [
+          "Debt",
+          "$280,000 proposed acquisition loan"
+        ],
+        [
+          "AR days",
+          "18 days on credit sales"
+        ]
+      ],
+      "source": {
+        "title": "A Consumer’s Guide to Buying a Franchise",
+        "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+        "kind": "US regulator guidance",
+        "note": "The FTC recommends reviewing actual outlet results and investigating repeated ownership changes. The fictional acquisition illustrates how unresolved location-specific evidence affects a verdict."
+      },
+      "evidence": "If a franchise has had several owners in a short time, perhaps the location isn’t profitable",
+      "calculations": []
     }
   ],
-  "researchNote": "All four modes were tied at 39 cases. Two new historical cases cover foundation and investor, using opened SEC filings from 2026 and 2022. The lessons address noncash interest capitalization and the effect of payment extensions on credit-quality indicators."
+  "researchNote": "Two new cases cover the least represented modes, lease and verdict. Research combines Box’s August 2026 lease amendment with the FTC’s September 2020 franchise acquisition guidance. Both primary sources were opened and checked. The verdict scenario and its statistics are fictional."
 }
 </script>
 <script>
