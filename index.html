@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-24T13:01:46.890769+00:00",
+  "checkedAt": "2026-12-25T13:01:17.221699+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6848,9 +6848,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "If a franchise has had several owners in a short time, perhaps the location isn’t profitable",
       "calculations": []
+    },
+    {
+      "id": "foundation-visa-2026-currency-translation-equity",
+      "mode": "foundation",
+      "concept": "Foreign currency translation and shareholders’ equity",
+      "caseType": "Historical case",
+      "prompt": "Visa’s US annual filing for September 30, 2026 describes translating Visa Europe’s euro financial statements into US dollars. Isolating a translation loss and ignoring taxes and hedges, how does that adjustment affect the consolidated statements?",
+      "choices": [
+        {
+          "text": "It reduces other comprehensive income and shareholders’ equity without reducing net income.",
+          "why": "Visa records translation adjustments in accumulated other comprehensive income, a component of equity."
+        },
+        {
+          "text": "It reduces operating profit because the European subsidiary incurred an additional operating expense.",
+          "why": "Translating financial statements into the reporting currency does not create an additional operating expense."
+        },
+        {
+          "text": "It reduces operating cash flow because the subsidiary must pay the exchange-rate difference.",
+          "why": "The translation adjustment itself requires no cash payment or currency exchange."
+        },
+        {
+          "text": "It leaves equity unchanged until the subsidiary converts its euros into dollars.",
+          "why": "The adjustment enters accumulated other comprehensive income during financial reporting even without a currency conversion."
+        }
+      ],
+      "explanation": "A foreign subsidiary’s translated net assets can change in dollar value as exchange rates move. Under Visa’s disclosed policy, the translation adjustment flows through other comprehensive income into equity, leaving net income unaffected by that adjustment.",
+      "note": "Historical US reporting policy. The isolated translation loss and exclusion of taxes and hedges are training assumptions.",
+      "stats": [],
+      "source": {
+        "title": "v-20260930",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "kind": "Historical SEC annual filing",
+        "note": "Visa’s fiscal 2026 Form 10-K establishes the translation policy for Visa Europe. The exercise isolates a hypothetical loss to demonstrate the statement relationship."
+      },
+      "evidence": "Resulting translation adjustments are recorded as a component of accumulated other comprehensive income (loss) on the consolidated balance sheets.",
+      "calculations": []
+    },
+    {
+      "id": "investor-constant-contact-free-retention-subscribers",
+      "mode": "investor",
+      "concept": "Paid customer retention and recurring revenue quality",
+      "caseType": "Historical case",
+      "prompt": "The SEC’s June 5, 2018 US settled action found that Constant Contact kept customers seeking cancellation on its active subscriber rolls by offering free service. Before valuing a similar subscription business using reported retention, what should an analyst request?",
+      "choices": [
+        {
+          "text": "Separate paying accounts from free extensions and track whether customers resume paying after each offer expires.",
+          "why": "This reveals how much reported retention represents continuing paid demand and how much depends on temporary concessions."
+        },
+        {
+          "text": "Confirm that retained accounts still have working logins and access to the service.",
+          "why": "Access can remain active throughout a free extension even when the customer has stopped paying."
+        },
+        {
+          "text": "Compare average subscription prices with competitors’ published prices.",
+          "why": "Published prices reveal little about which retained customers actually pay those prices."
+        },
+        {
+          "text": "Reconcile total subscription revenue to the general ledger without reviewing individual account histories.",
+          "why": "An accurate revenue total can coexist with an inflated active subscriber count and misleading retention statistics."
+        }
+      ],
+      "explanation": "A customer receiving free service can remain on an active account list after deciding to cancel. Following those customers through the end of their concessions helps establish whether reported retention supports future recurring revenue.",
+      "note": "The SEC announced settled administrative findings on June 5, 2018. Endurance and Constant Contact settled without admitting or denying those findings. The proposed diligence procedures are training applications.",
+      "stats": [],
+      "source": {
+        "title": "SEC Charges Online Marketing Company for Inflating Subscriber Numbers",
+        "url": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/33-10504-s",
+        "kind": "Historical enforcement case",
+        "note": "The SEC describes Constant Contact’s free-service retention program and the settlement. The exercise develops an independent test of paid customer retention."
+      },
+      "evidence": "offer free service to customers who sought to cancel their subscriptions",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover the least represented modes, lease and verdict. Research combines Box’s August 2026 lease amendment with the FTC’s September 2020 franchise acquisition guidance. Both primary sources were opened and checked. The verdict scenario and its statistics are fictional."
+  "researchNote": "All four modes were tied at 40 cases. Two new historical cases cover foundation and investor, using an opened 2026 SEC filing and a 2018 SEC enforcement summary. Both lessons were checked against the supplied library for duplication."
 }
 </script>
 <script>
