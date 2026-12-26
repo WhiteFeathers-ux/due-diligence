@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-25T13:01:17.221699+00:00",
+  "checkedAt": "2026-12-26T20:55:30.508435+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -6920,9 +6920,102 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "offer free service to customers who sought to cancel their subscriptions",
       "calculations": []
+    },
+    {
+      "id": "lease-sitime-2026-assignment-recapture-notice",
+      "mode": "lease",
+      "concept": "Landlord recapture rights during assignment",
+      "caseType": "Historical case",
+      "prompt": "SiTime’s March 23, 2026 lease in Santa Clara, California gives the landlord a recapture option for certain proposed transfers, subject to exceptions. What should a bakery planning to sell its business learn before submitting an assignment request under similar terms?",
+      "choices": [
+        {
+          "text": "Check whether notice triggers recapture, identify exceptions and protect the sale if the premises become unavailable.",
+          "why": "The notice itself can activate a landlord election that affects whether the buyer can occupy the premises."
+        },
+        {
+          "text": "Submit the request immediately because recapture rights arise only after the assignment closes.",
+          "why": "The documented provision allows the landlord to exercise its option during the proposed transfer process."
+        },
+        {
+          "text": "Rely on the buyer’s strong financial position to eliminate the landlord’s recapture option.",
+          "why": "A financially qualified buyer may help obtain consent, but qualification alone does not eliminate a separate contractual option."
+        },
+        {
+          "text": "Assume a preliminary transfer notice is harmless until the final buyer and transaction terms are identified.",
+          "why": "The lease expressly contemplates notice before the proposed transferee or transaction terms have been determined."
+        }
+      ],
+      "explanation": "A landlord’s right to take back space can affect the value and feasibility of a business sale. Review the notice sequence, applicable exceptions and landlord election period before promising a buyer continued occupancy.",
+      "note": "The California lease and its transfer provisions are historical. The bakery sale is a hypothetical application of that contract, without any claim that SiTime attempted an assignment or experienced recapture.",
+      "stats": [],
+      "source": {
+        "title": "3250—3260 JAY STREET LEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000041/exhibit103-leaseagreement.htm",
+        "kind": "SEC-filed commercial lease",
+        "note": "Section 14.4 documents the notice-triggered recapture option and exclusions. The bakery transaction and recommended sale protections are training applications."
+      },
+      "evidence": "in order to allow Landlord to elect to recapture the Contemplated Transfer Space.",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-franchise-local-advertising-funded",
+      "mode": "verdict",
+      "concept": "Separate franchise advertising contributions and local marketing costs",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ohio bakery Juniper Glaze pays into a franchise advertising fund. Verified records show the fund provides no local promotion, and the buyer has secured approval for a separate local campaign. Independent valuation includes both costs, and the agreed price falls below that valuation. Essential diligence is complete, financing and working capital are committed, and checked downside forecasts cover both marketing costs, operations, maintenance and debt while preserving reserves and meeting the buyer’s return hurdle. What is your verdict?",
+      "choices": [
+        {
+          "text": "Invest",
+          "why": "The buyer has verified the advertising arrangement, budgeted both obligations and established that the price and financing work under downside conditions."
+        },
+        {
+          "text": "Investigate",
+          "why": "The relevant uncertainty has been resolved through verification of fund spending, campaign approval and independent financial review."
+        },
+        {
+          "text": "Pass",
+          "why": "The absence of local fund spending creates an additional cost, but the verified economics already accommodate it."
+        }
+      ],
+      "explanation": "A franchise advertising contribution can support activities that provide little direct promotion for an individual outlet. Here the buyer has confirmed the actual arrangement and included a separately funded local campaign in the acquisition economics.",
+      "note": "Juniper Glaze, all financial figures, advertising arrangements, approvals, valuation findings and financing assumptions are fictional. The FTC guidance supplies the diligence principle.",
+      "stats": [
+        [
+          "Revenue",
+          "$1.35 million annually"
+        ],
+        [
+          "Margins",
+          "12% operating margin after both marketing costs"
+        ],
+        [
+          "Customer mix",
+          "80% retail, 20% wholesale"
+        ],
+        [
+          "Occupancy",
+          "8% of revenue"
+        ],
+        [
+          "Debt",
+          "$260,000 acquisition loan"
+        ],
+        [
+          "AR days",
+          "19 days on wholesale accounts"
+        ]
+      ],
+      "source": {
+        "title": "A Consumer’s Guide to Buying a Franchise",
+        "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+        "kind": "US Federal Trade Commission practitioner guidance",
+        "note": "The FTC explains advertising-fund allocation and recommends checking local spending and independent advertising permissions. The acquisition and its favorable outcome are fictional."
+      },
+      "evidence": "Read Item 11 to learn whether franchisees need the franchisor’s consent to develop and buy their own advertising.",
+      "calculations": []
     }
   ],
-  "researchNote": "All four modes were tied at 40 cases. Two new historical cases cover foundation and investor, using an opened 2026 SEC filing and a 2018 SEC enforcement summary. Both lessons were checked against the supplied library for duplication."
+  "researchNote": "Two new cases cover the least-represented modes, lease and verdict. Research combines a March 2026 SEC-filed lease with older FTC franchise guidance. The historical lease terms and fictional acquisition assumptions are distinguished throughout."
 }
 </script>
 <script>
