@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-26T20:55:30.508435+00:00",
+  "checkedAt": "2026-12-27T13:01:27.011126+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -7013,9 +7013,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "Read Item 11 to learn whether franchisees need the franchisor’s consent to develop and buy their own advertising.",
       "calculations": []
+    },
+    {
+      "id": "foundation-newhydrogen-2026-antidilutive-securities",
+      "mode": "foundation",
+      "concept": "Loss per share and anti-dilutive securities",
+      "caseType": "Historical case",
+      "prompt": "NewHydrogen’s US Form 10-Q for September 30, 2026 reports identical basic and diluted loss per share despite outstanding options and warrants. Why were those potential shares excluded?",
+      "choices": [
+        {
+          "text": "Including them would reduce the reported loss per share, making the result appear more favorable.",
+          "why": "Potential shares that make a loss per share smaller in magnitude are anti-dilutive and excluded from diluted earnings per share."
+        },
+        {
+          "text": "Options and warrants enter diluted earnings per share only after holders exercise them.",
+          "why": "Diluted earnings per share can incorporate potential shares before exercise when they have a dilutive effect."
+        },
+        {
+          "text": "The company had already included every outstanding option and warrant in basic shares.",
+          "why": "The filing separately identifies potential shares excluded from the diluted calculation. Basic shares generally reflect actual common shares outstanding."
+        },
+        {
+          "text": "Reporting a net loss permanently eliminates the dilution associated with outstanding securities.",
+          "why": "The exclusion depends on the reporting period’s results. Those securities may dilute earnings in a future profitable period."
+        }
+      ],
+      "explanation": "Adding potential shares to the denominator during a loss period can make the reported loss per share look smaller. Equal basic and diluted figures therefore do not establish that shareholders face no future dilution.",
+      "note": "Historical US financial reporting example for the quarter ended September 30, 2026. The explanation illustrates the accounting treatment without forecasting future profitability or exercise activity.",
+      "stats": [],
+      "source": {
+        "title": "FORM 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/form10-q.htm",
+        "kind": "Historical SEC quarterly filing",
+        "note": "NewHydrogen identifies excluded options and warrants and explains why basic and diluted results were identical. The answer choices are instructional."
+      },
+      "evidence": "Dilutive securities having an anti-dilutive effect on diluted earnings per share are excluded from the calculation.",
+      "calculations": []
+    },
+    {
+      "id": "investor-luckin-fabricated-operational-records",
+      "mode": "investor",
+      "concept": "Independent verification of retail sales volume",
+      "caseType": "Historical case",
+      "prompt": "In its December 16, 2020 US action against China-based Luckin Coffee, the SEC alleged fabricated retail sales, inflated expenses and a fake operations database. Before valuing a similar café chain, which check best tests whether reported purchases actually occurred?",
+      "choices": [
+        {
+          "text": "Match sampled sales to independently obtained payment-processor records, customer evidence and store-level product usage.",
+          "why": "Independent transaction evidence and physical consumption can expose sales that appear consistently across manipulated internal systems."
+        },
+        {
+          "text": "Reconcile the sales ledger to management’s operations database and investigate differences.",
+          "why": "Both records could reflect the same fabricated transactions, so agreement provides limited independent assurance."
+        },
+        {
+          "text": "Compare reported ingredient expenses with revenue and accept growth if the margin looks reasonable.",
+          "why": "Inflating expenses alongside sales can preserve plausible margins despite fictitious customer activity."
+        },
+        {
+          "text": "Compare the chain’s reported sales growth with store openings and accept it if both increased.",
+          "why": "New locations establish additional selling capacity but cannot establish whether the reported customer transactions occurred."
+        }
+      ],
+      "explanation": "The SEC alleged that fabricated transactions were supported by manipulated operational and financial records. An analyst should seek evidence generated independently of management and test whether actual store activity supports reported revenue.",
+      "note": "The SEC filed its complaint in the Southern District of New York on December 16, 2020. Luckin agreed to settle without admitting or denying the allegations, subject to court approval at the time of the announcement. The diligence procedures are training recommendations.",
+      "stats": [],
+      "source": {
+        "title": "Luckin Coffee Agrees to Pay $180 Million Penalty to Settle Accounting Fraud Charges",
+        "url": "https://www.sec.gov/newsroom/press-releases/2020-319",
+        "kind": "Historical enforcement case",
+        "note": "The SEC release describes alleged fictitious transactions, inflated expenses and manipulated records. The proposed verification procedures are an educational application."
+      },
+      "evidence": "creating a fake operations database, and altering accounting and bank records to reflect the false sales.",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover the least-represented modes, lease and verdict. Research combines a March 2026 SEC-filed lease with older FTC franchise guidance. The historical lease terms and fictional acquisition assumptions are distinguished throughout."
+  "researchNote": "All four modes were tied at 41 cases. Two new questions cover foundation and investor, using an opened 2026 SEC filing and an older SEC enforcement release. Both lessons are distinct from the supplied library."
 }
 </script>
 <script>
