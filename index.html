@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-27T13:01:27.011126+00:00",
+  "checkedAt": "2026-12-28T13:01:31.989515+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -7085,9 +7085,102 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "creating a fake operations database, and altering accounting and bank records to reflect the false sales.",
       "calculations": []
+    },
+    {
+      "id": "lease-trex-bio-2026-variable-expense-gross-up",
+      "mode": "lease",
+      "concept": "Occupancy adjustments to variable operating expenses",
+      "caseType": "Historical case",
+      "prompt": "Trex Bio’s April 15, 2026 lease in South San Francisco, California calculates certain variable building expenses using 95% occupancy when average occupancy falls below that level. What should a bakery reviewing similar terms do before assuming vacancies will reduce its shared expenses?",
+      "choices": [
+        {
+          "text": "Identify which expenses vary with occupancy and model the landlord’s permitted adjustment before applying the tenant’s share.",
+          "why": "The adjustment can increase the expense pool used for billing even when actual building usage falls."
+        },
+        {
+          "text": "Apply the tenant’s percentage directly to the building’s actual utility and trash invoices.",
+          "why": "Those invoices provide a useful starting point but omit the contractual occupancy adjustment."
+        },
+        {
+          "text": "Increase every building expense to the assumed occupancy level, including fixed property taxes.",
+          "why": "The provision targets costs that vary with occupancy. Applying it to fixed costs would overstate the adjustment."
+        },
+        {
+          "text": "Reduce the tenant’s contractual expense percentage in proportion to the vacant space.",
+          "why": "The provision changes the expense calculation. It does not grant a corresponding reduction in the tenant’s percentage."
+        }
+      ],
+      "explanation": "An occupancy gross-up estimates eligible expenses at a specified level of building use. A bakery should request a sample reconciliation showing actual expenses, adjusted expenses and its resulting share before relying on savings from vacancies.",
+      "note": "The California lease and occupancy threshold are documented. The bakery application is a training exercise. Other leases may use different formulas and exceptions.",
+      "stats": [],
+      "source": {
+        "title": "LEASE AGREEMENT",
+        "url": "https://www.sec.gov/Archives/edgar/data/2139097/000119312526395671/ck0002139097-ex10_3.htm",
+        "kind": "SEC-filed commercial lease",
+        "note": "Trex Bio’s lease, Exhibit 10.3, Section 5(e), establishes the occupancy adjustment, identifies variable expenses and specifies a base-year exception. The bakery budgeting exercise is hypothetical."
+      },
+      "evidence": "shall be computed as though the Building had been 95% occupied on average during such year.",
+      "calculations": []
+    },
+    {
+      "id": "verdict-bakery-seller-debt-repayment-priority",
+      "mode": "verdict",
+      "concept": "Coordinating bank and seller debt repayment schedules",
+      "caseType": "Adapted case",
+      "prompt": "Fictional Ontario bakery Maple Sift’s bank prohibits seller-note payments until its acquisition loan is repaid. The seller signs a revised agreement deferring all payments until then, followed by affordable instalments. Counsel and the bank confirm the schedules agree. Independent downside forecasts cover both repayment periods, including accrued interest, operations and maintenance, while preserving reserves and meeting the buyer’s return hurdle. Financing and working capital are committed, essential diligence is complete, and the agreed price is below an independent valuation. What is your verdict?",
+      "choices": [
+        {
+          "text": "Invest",
+          "why": "The signed agreements resolve the repayment conflict, and verified cash forecasts support the entire debt schedule at an independently supported price."
+        },
+        {
+          "text": "Investigate",
+          "why": "Further review would be appropriate if bank approval or the cost of deferred interest remained uncertain. Both have been addressed."
+        },
+        {
+          "text": "Pass",
+          "why": "Deferring seller payments creates a future obligation, but the verified forecasts establish that the bakery can fund it under the agreed terms."
+        }
+      ],
+      "explanation": "A bank can restrict when an acquisition buyer may repay the seller. Here, the signed payment schedules are compatible, and the buyer has tested affordability through the final seller instalment. The supported price and completed diligence justify proceeding under the stated assumptions.",
+      "note": "Maple Sift, all financial figures, financing restrictions, signed agreements, valuation and diligence outcomes are fictional. BDC provides the Canadian financing principle.",
+      "stats": [
+        [
+          "Revenue",
+          "CAD 1.6 million annually"
+        ],
+        [
+          "Margins",
+          "Gross 59% · EBITDA 16%"
+        ],
+        [
+          "Customer mix",
+          "Retail 76% · Wholesale 24%"
+        ],
+        [
+          "Occupancy",
+          "8% of revenue"
+        ],
+        [
+          "Debt",
+          "CAD 330,000 bank loan · CAD 110,000 seller note"
+        ],
+        [
+          "AR days",
+          "18 days"
+        ]
+      ],
+      "source": {
+        "title": "Everything you need to know about vendor financing",
+        "url": "https://www.bdc.ca/en/articles-tools/start-buy-business/buy-business/how-vendor-financing-can-help-your-acquisition",
+        "kind": "Practitioner guidance",
+        "note": "BDC’s November 7, 2022 guidance explains how a bank may require priority over seller repayments. The bakery, sequencing agreement and investment outcome are fictional."
+      },
+      "evidence": "Most of the time, they’ll require that you cover your debts to them before repaying the vendor.",
+      "calculations": []
     }
   ],
-  "researchNote": "All four modes were tied at 41 cases. Two new questions cover foundation and investor, using an opened 2026 SEC filing and an older SEC enforcement release. Both lessons are distinct from the supplied library."
+  "researchNote": "Two new cases cover the least represented modes, lease and verdict. The lease case draws on an April 2026 California agreement filed with the SEC. The fictional acquisition applies BDC's November 2022 guidance on repayment priority. Both primary sources were opened and reviewed."
 }
 </script>
 <script>
