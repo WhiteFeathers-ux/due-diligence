@@ -254,7 +254,7 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
 <body><div class="shell" id="shell" data-view="home"><header class="mast"><span class="brand">Due Diligence</span><span id="xp">0 XP</span></header><p id="storage" class="storage hidden" role="status">Progress stays in this session. Browser storage is unavailable.</p><main id="app" tabindex="-1"></main><p class="savefoot">Offline practice · <span id="save-status">Saved in this browser</span></p></div>
 <script type="application/json" id="research-data">{
   "version": 1,
-  "checkedAt": "2026-12-28T13:01:31.989515+00:00",
+  "checkedAt": "2026-12-31T13:01:35.694007+00:00",
   "schedule": "Daily at 08:00 America/Indiana/Indianapolis",
   "cases": [
     {
@@ -7178,9 +7178,81 @@ button.ans:active{background:color-mix(in srgb,var(--mc) 12%,transparent)}
       },
       "evidence": "Most of the time, they’ll require that you cover your debts to them before repaying the vendor.",
       "calculations": []
+    },
+    {
+      "id": "foundation-fundrise-2026-equity-method-distributions",
+      "mode": "foundation",
+      "concept": "Equity-method earnings and cash distributions",
+      "caseType": "Adapted case",
+      "prompt": "Fundrise eREIT’s US Form 10-Q for September 30, 2026 describes equity-method accounting. In a simplified example, an investor has already recognized its share of an affiliate’s earnings. The affiliate then distributes cash from those earnings, well below the investment’s carrying value. Ignoring taxes, what happens upon receipt?",
+      "choices": [
+        {
+          "text": "Cash increases, the investment balance decreases and net income is unchanged.",
+          "why": "The investor already recognized the earnings. Receiving the distribution converts part of the investment balance into cash."
+        },
+        {
+          "text": "Cash and dividend income increase, while the investment balance stays unchanged.",
+          "why": "Recording income again would count the same underlying earnings twice under the equity method."
+        },
+        {
+          "text": "Cash increases and a distribution liability arises until the affiliate closes its books.",
+          "why": "The investor receives a distribution with no repayment obligation in this example."
+        },
+        {
+          "text": "Cash and retained earnings increase directly, bypassing the investment account.",
+          "why": "The earlier earnings recognition already affected the investor’s income. The distribution reduces the investment’s carrying amount."
+        }
+      ],
+      "explanation": "Under the equity method, the investor recognizes its share of the affiliate’s earnings as they arise. A subsequent ordinary distribution of those earnings increases cash and reduces the investment balance without creating additional profit.",
+      "note": "The filing describes Fundrise eREIT’s accounting policy. The distribution, its relationship to previously recognized earnings and the sufficient carrying balance are fictional training assumptions.",
+      "stats": [],
+      "source": {
+        "title": "freit-20260930",
+        "url": "https://www.sec.gov/Archives/edgar/data/2093809/000209380926000039/freit-20260930.htm",
+        "kind": "SEC Form 10-Q",
+        "note": "Fundrise eREIT, LLC’s September 2026 quarterly report explains adjustments to equity-method investments for distributions and earnings. The exercise supplies a simplified fictional transaction."
+      },
+      "evidence": "the investment is originally recorded at cost and adjusted for contributions, distributions, basis difference",
+      "calculations": []
+    },
+    {
+      "id": "investor-pg-venezuela-cash-repatriation",
+      "mode": "investor",
+      "concept": "Currency convertibility and parent-company debt coverage",
+      "caseType": "Historical case",
+      "prompt": "Procter & Gamble’s US annual report for June 30, 2017 describes Venezuelan currency restrictions that impaired local operations’ ability to pay dividends and certain US-dollar bills. Before counting an overseas subsidiary’s cash toward a parent company’s upcoming dollar debt payments, what should an analyst verify?",
+      "choices": [
+        {
+          "text": "Verify currency conversion access, permitted transfers and the amount that can reach the parent before payment deadlines.",
+          "why": "Debt coverage depends on whether the parent can obtain usable dollars when its obligations fall due."
+        },
+        {
+          "text": "Translate the subsidiary’s bank balance at the reporting exchange rate and include the full amount.",
+          "why": "An accounting exchange rate does not establish that the subsidiary can actually convert or transfer the funds."
+        },
+        {
+          "text": "Confirm the subsidiary earned enough local profit to cover the parent’s scheduled payments.",
+          "why": "Local profitability does not establish access to foreign currency or permission to remit dividends."
+        },
+        {
+          "text": "Confirm the parent owns all subsidiary shares and therefore controls its dividend policy.",
+          "why": "Ownership alone cannot overcome external currency restrictions or transfer delays."
+        }
+      ],
+      "explanation": "P&G reported that Venezuelan exchange restrictions impaired dividend payments and purchases requiring US dollars. A parent-level liquidity forecast should separately identify cash that can be converted and transferred in time to service debt.",
+      "note": "The Venezuelan restrictions are historical facts reported by P&G. The parent-company debt test is a training application and does not assert that P&G missed debt payments or that the historical restrictions remain in effect.",
+      "stats": [],
+      "source": {
+        "title": "FY1617 10-K Document",
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042417000047/fy161710-kreport.htm",
+        "kind": "SEC Form 10-K",
+        "note": "Procter & Gamble’s fiscal 2017 annual report documents Venezuelan exchangeability restrictions and their effects on dividend payments and dollar-denominated purchases. The debt-coverage application is illustrative."
+      },
+      "evidence": "restricted our Venezuelan operations’ ability to pay dividends",
+      "calculations": []
     }
   ],
-  "researchNote": "Two new cases cover the least represented modes, lease and verdict. The lease case draws on an April 2026 California agreement filed with the SEC. The fictional acquisition applies BDC's November 2022 guidance on repayment priority. Both primary sources were opened and reviewed."
+  "researchNote": "All four modes were tied at 42 cases. Two new questions draw on directly reviewed SEC filings from 2026 and 2017, covering equity-method distributions and access to overseas subsidiary cash. Both lessons are distinct from the supplied library."
 }
 </script>
 <script>
